@@ -4,11 +4,11 @@ Data Engineer based in **Pune, India**. I build data pipelines (batch and stream
 
 ### 🛠️ Tech stack
 
-**Languages:** Python (pandas, NumPy), SQL
-**Data engineering:** Apache Airflow, Apache Kafka, Spark Structured Streaming, Microsoft Fabric (Lakehouse, Warehouse, Direct Lake), Databricks
-**Databases:** MySQL, PostgreSQL, SQLite
-**BI and analytics:** Power BI (DAX), Excel (Power Pivot), statistics and machine learning (scikit-learn, XGBoost)
-**Tools:** Git, Linux / WSL, Jupyter
+- **Languages:** Python (pandas, NumPy), SQL
+- **Data engineering:** Apache Airflow, Apache Kafka, Spark Structured Streaming, Microsoft Fabric (Lakehouse, Warehouse, Direct Lake), Databricks
+- **Databases:** MySQL, PostgreSQL, SQLite
+- **BI and analytics:** Power BI (DAX), Excel (Power Pivot), statistics and machine learning (scikit-learn, XGBoost)
+- **Tools:** Git, Linux / WSL, Jupyter
 
 ### 🚀 Featured projects
 
